@@ -1,0 +1,4 @@
+whisper-tiny/config     sha256:ffdccec4f3211f4c63310f2b7098f309fe70f3952cedc5e4d11e43f5b2379b98 1983      https://huggingface.co/openai/whisper-tiny/resolve/main/config.json
+whisper-tiny/tokenizer  sha256:27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566 2480466   https://huggingface.co/openai/whisper-tiny/resolve/main/tokenizer.json
+whisper-tiny/model      sha256:7ebd0e69e78190ffe1438491fa05cc1f5c1aa3a4c4db3bc1723adbb551ea2395 151061672 https://huggingface.co/openai/whisper-tiny/resolve/main/model.safetensors
+whisper-tiny/filters    sha256:85818f156f7e189453901a515e4726d270d307f976e161cf9403e8caab405498 64320     https://raw.githubusercontent.com/huggingface/candle/main/candle-examples/examples/whisper/melfilters.bytes
