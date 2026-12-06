@@ -1,0 +1,134 @@
+# Solen's download catalog: a starting copy (https://github.com/solen-mp/solen/issues/2347).
+# The format and the steps to sign and publish it are in docs/download-catalog.md.
+#
+# Checksums and sizes are those in crates/solen-component/trusted-modules.txt; every address names a fixed revision.
+
+format = 1
+sequence = 1
+
+[[item]]
+id = "silero-vad-v5"
+kind = "model"
+name = "Silero voice detector"
+description = "Finds where people speak in the audio"
+version = "1"
+license = "MIT"
+needs_solen = "1.0.0-beta.1"
+
+  [[item.file]]
+  name = "silero-vad-v5"
+  label = "Silero voice detector"
+  size = 1239836
+  sha256 = "6672fa92efad727b2124df0da8fe9021c589b66416f8d07d4eb07f086d92dcd0"
+  url = "https://huggingface.co/idle-intelligence/silero-vad-v5-safetensors/resolve/d721bc641092d7f6a0215c917c58eb30528abf25/silero-vad-v5.safetensors"
+
+[[item]]
+id = "whisper-tiny"
+kind = "model"
+name = "Whisper Tiny"
+description = "Speech recognition, the smallest and fastest"
+version = "1"
+license = "Apache-2.0"
+needs_solen = "1.0.0-beta.1"
+
+  [[item.file]]
+  name = "config"
+  label = "Whisper Tiny, settings"
+  size = 1983
+  sha256 = "ffdccec4f3211f4c63310f2b7098f309fe70f3952cedc5e4d11e43f5b2379b98"
+  url = "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/config.json"
+
+  [[item.file]]
+  name = "tokenizer"
+  label = "Whisper Tiny, word list"
+  size = 2480466
+  sha256 = "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566"
+  url = "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/tokenizer.json"
+
+  [[item.file]]
+  name = "model"
+  label = "Whisper Tiny, speech model"
+  size = 151061672
+  sha256 = "7ebd0e69e78190ffe1438491fa05cc1f5c1aa3a4c4db3bc1723adbb551ea2395"
+  url = "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/model.safetensors"
+
+  [[item.file]]
+  name = "filters"
+  label = "Whisper Tiny, audio filters"
+  size = 64320
+  sha256 = "85818f156f7e189453901a515e4726d270d307f976e161cf9403e8caab405498"
+  url = "https://raw.githubusercontent.com/huggingface/candle/a3b1699409def0bf1ea690c12f81774ce17384d2/candle-examples/examples/whisper/melfilters.bytes"
+
+[[item]]
+id = "whisper-base"
+kind = "model"
+name = "Whisper Base"
+description = "Speech recognition, small and fast"
+version = "1"
+license = "Apache-2.0"
+needs_solen = "1.0.0-beta.1"
+
+  [[item.file]]
+  name = "config"
+  label = "Whisper Base, settings"
+  size = 1983
+  sha256 = "a153c53883a6799b6f056b4a8d1a515c9926d03994682ba88a7616618d7da0c1"
+  url = "https://huggingface.co/openai/whisper-base/resolve/e37978b90ca9030d5170a5c07aadb050351a65bb/config.json"
+
+  [[item.file]]
+  name = "tokenizer"
+  label = "Whisper Base, word list"
+  size = 2480466
+  sha256 = "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566"
+  url = "https://huggingface.co/openai/whisper-base/resolve/e37978b90ca9030d5170a5c07aadb050351a65bb/tokenizer.json"
+
+  [[item.file]]
+  name = "model"
+  label = "Whisper Base, speech model"
+  size = 290403936
+  sha256 = "07cadb9f25677c8d50df603e66a98fbd842cce45047139baeb16e6219a1e807b"
+  url = "https://huggingface.co/openai/whisper-base/resolve/e37978b90ca9030d5170a5c07aadb050351a65bb/model.safetensors"
+
+  [[item.file]]
+  name = "filters"
+  label = "Whisper Base, audio filters"
+  size = 64320
+  sha256 = "85818f156f7e189453901a515e4726d270d307f976e161cf9403e8caab405498"
+  url = "https://raw.githubusercontent.com/huggingface/candle/a3b1699409def0bf1ea690c12f81774ce17384d2/candle-examples/examples/whisper/melfilters.bytes"
+
+[[item]]
+id = "whisper-small"
+kind = "model"
+name = "Whisper Small"
+description = "Speech recognition, slower and more accurate"
+version = "1"
+license = "Apache-2.0"
+needs_solen = "1.0.0-beta.1"
+
+  [[item.file]]
+  name = "config"
+  label = "Whisper Small, settings"
+  size = 1967
+  sha256 = "e6a2b489da1b5aed65a8eb8d1e7466fa867ad5643a8bc138ba708bd56b2875c4"
+  url = "https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/config.json"
+
+  [[item.file]]
+  name = "tokenizer"
+  label = "Whisper Small, word list"
+  size = 2480466
+  sha256 = "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566"
+  url = "https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/tokenizer.json"
+
+  [[item.file]]
+  name = "model"
+  label = "Whisper Small, speech model"
+  size = 966995080
+  sha256 = "1d7734884874f1a1513ed9aa760a4f8e97aaa02fd6d93a3a85d27b2ae9ca596b"
+  url = "https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/model.safetensors"
+
+  [[item.file]]
+  name = "filters"
+  label = "Whisper Small, audio filters"
+  size = 64320
+  sha256 = "85818f156f7e189453901a515e4726d270d307f976e161cf9403e8caab405498"
+  url = "https://raw.githubusercontent.com/huggingface/candle/a3b1699409def0bf1ea690c12f81774ce17384d2/candle-examples/examples/whisper/melfilters.bytes"
