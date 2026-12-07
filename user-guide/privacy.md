@@ -25,6 +25,7 @@ Solen keeps its data in its own folder, `%APPDATA%\Solen` (paste that into File 
 |---|---|---|
 | Settings | `solen.toml` | The settings, shortcuts and control bar you have changed; anything not listed uses its default |
 | Earlier settings | `solen.toml.before-update` (and numbered copies) | Your settings as they were before an update converted them |
+| Setup's answers | `setup.toml` and `setup.applied.toml` | What you chose on Setup's pages, and which of those answers Solen has already applied |
 | Where you stopped | `resume.toml` | An anonymous fingerprint of each video and a time, never its name or location |
 | Each video's choices | `tracks.toml` | Tracks, zoom, loop, crop, timing and named views, under a key made from each file's contents |
 | Picture adjustments | `picture.toml` | The adjustments set on each video, to offer them again |
