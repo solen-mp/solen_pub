@@ -79,7 +79,7 @@ The files plugins download are listed under **Components** on the Plugins page, 
 - **Download** or **Finish download** fetches a missing or incomplete one.
 - **Repair** downloads a damaged one again.
 - **Delete** removes one, after asking. Solen downloads it again if something needs it. A component that is downloading is not deleted: cancel the download first.
-- **Delete unused** removes every component no installed plugin uses, after asking.
+- **Delete unused** removes every component no installed plugin uses, after asking. It keeps one that is downloading, and one that a plugin being installed uses, even if it was in the list it asked about.
 - **Check downloaded files** reads each file again to make sure it is still the one Solen downloaded.
 
 ## Managing installed plugins
