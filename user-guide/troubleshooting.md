@@ -74,7 +74,8 @@ Your changes are kept. Try the write again from Properties, or discard them ther
 
 - The revert button beside a changed setting puts that one back.
 - **Reset page** puts back one page; **Restore defaults** puts back everything (see [The settings window](settings.md#the-settings-window)).
-- After an update that converted your settings, your old settings are kept beside them as `solen.toml.before-update`.
+- After an update, Solen converts settings an older version wrote the first time it starts, and says so once in a short message. Your old settings are kept beside them as `solen.toml.before-update`.
+- An update applies an answer from Setup's pages only when you changed it there, so a setting you changed in Solen stays as you set it.
 
 ## Logs
 
