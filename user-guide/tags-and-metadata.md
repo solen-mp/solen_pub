@@ -28,7 +28,11 @@ Solen can edit Matroska and WebM files (.mkv, .mka, .mks and .webm). For other f
    - rename a chapter, change its time, set it to where the video is now, delete it, or choose **Add chapter here**, on the Chapters tab;
    - add an actor (with a character, if you like) or a crew member, on the Credits tab;
    - add a tag from a list of known tags, or one with a name of your own, and delete a tag, on the Tags tab.
+
+   If Solen refuses something you add (a tag with no value, for example), it says why and leaves what you typed in the form, so you can correct it.
 3. Choose **Save** to review and write the changes, or **Cancel** to drop them.
+
+If the side panel is popped out into its own window, closing that window while editing ends the editing, as closing the panel does, and Solen asks before writing anything.
 
 Nothing is written while you edit. Your changes are held until you save or cancel.
 
@@ -43,6 +47,8 @@ When you save, Solen asks **Write changes to** *file***?** and lists every chang
 Pressing Enter by accident chooses Keep editing, not Write.
 
 When the write is done, Solen says how many changes it wrote. If it fails, your changes are kept: you can try the write again from Properties, or discard them there. If the file was changed by another program while it played, Solen suggests turning on [Lock the playing file](settings.md#playback).
+
+Sometimes Solen cannot write your changes at all, and says so instead of asking: for example, when a plugin has staged a different value for the same tag, or the player reports a different file from the one Solen opened. Your changes are kept then too. Properties says why they were not written, with **Drop them** under the note to throw them away. When Properties can still edit the file (a plugin's value in the way, for example), you can change them instead: choose **Edit**, change them, and choose **Save** to try again. When it cannot (another file reported, for example), the note offers only **Drop them**. Closing Solen with such changes offers only **Discard and close** and **Don't close**.
 
 A plugin that edits tags asks through the same question, naming itself, and nothing it staged is written until you choose **Write changes**.
 
@@ -73,13 +79,15 @@ Solen remembers the crop, offsets, loop, picture adjustments and views you set f
    - the picture adjustments;
    - the named views.
    It can also offer to remove settings saved in the file before.
+
+   An offset is saved on one of the file's own tracks. If the audio or subtitle track playing was loaded from a separate file (or none is chosen), that offset is not listed, and the question says why.
 3. Untick what you do not want, and choose **Review changes**. The usual [write question](#writing-changes-to-the-file) lists every change before anything is written.
 
 A crop rule such as Auto or 16:9 is not saved this way; only a crop rectangle you drew is.
 
 When you open a video that carries these settings, Solen uses them while [Use the settings a video carries](settings.md#files) is on (the default).
 
-The Picture tab's **Save into the file** button saves the picture adjustments the same way.
+The Picture tab's **Save into the file** button saves the picture adjustments the same way, with only the picture ticked. With nothing adjusted, it reads **Remove from the file** when the file holds saved adjustments, and removes them the same way.
 
 ## Named views in the file
 
