@@ -48,6 +48,8 @@ Pressing Enter by accident chooses Keep editing, not Write.
 
 When the write is done, Solen says how many changes it wrote. If it fails, your changes are kept: you can try the write again from Properties, or discard them there. If the file was changed by another program while it played, Solen suggests turning on [Lock the playing file](settings.md#playback).
 
+If the file no longer has a track, edition or attached file that your changes are about (another program rewrote it, or another file now has its name), Solen writes nothing and says so, because the rest of your changes may not be about the file you reviewed. Discard the changes and make them again.
+
 Sometimes Solen cannot write your changes at all, and says so instead of asking: for example, when a plugin has staged a different value for the same tag, or the player reports a different file from the one Solen opened. Your changes are kept then too. Properties says why they were not written, with **Drop them** under the note to throw them away. When Properties can still edit the file (a plugin's value in the way, for example), you can change them instead: choose **Edit**, change them, and choose **Save** to try again. When it cannot (another file reported, for example), the note offers only **Drop them**. Closing Solen with such changes offers only **Discard and close** and **Don't close**.
 
 A plugin that edits tags asks through the same question, naming itself, and nothing it staged is written until you choose **Write changes**.
