@@ -56,9 +56,9 @@ Open **Video > Picture Adjustments…** or the **Picture** tab (under **More** i
 
 - **Auto** measures the frame on screen once and sets brightness, contrast and saturation.
 - **Continuous Auto** keeps measuring about every half second while it is on.
-- Double-click a slider's name, or press **Delete** on the slider, to put that one back.
+- **Reset** beside a slider's number puts that one back. So does a double-click on its name, or **Delete** on the slider.
 - **Reset all** puts every slider back.
-- **Save into the file** writes the adjustments into an MKV or WebM file, so they come back with it (see [Saving your settings into the video file](tags-and-metadata.md#saving-your-settings-into-the-video-file)).
+- **Save into the file** writes the adjustments into an MKV or WebM file, so they come back with it (see [Saving your settings into the video file](tags-and-metadata.md#saving-your-settings-into-the-video-file)). It is available only for a file that can hold them. When nothing is adjusted and the file already holds saved adjustments, the button reads **Remove from the file** and takes them out.
 
 When you play a video again, Solen offers the adjustments you set on it before. They are never applied without your yes, and never offered for another video.
 
