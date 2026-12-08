@@ -97,6 +97,7 @@ The seek steps (5, 10 and 60 seconds by default) are set at the top of the Keybo
 | Action | Default shortcut |
 |---|---|
 | Show / hide subtitles | V |
+| Next subtitle track | none |
 | Subtitle earlier | none |
 | Subtitle later | none |
 | Reset subtitle offset | none |
@@ -131,13 +132,15 @@ The wheel's zoom follows [Zoom with the wheel](settings.md#mouse-wheel): with Sh
 | Always on top | none |
 | Grow window | Ctrl+Wheel Up |
 | Shrink window | Ctrl+Wheel Down |
-| Toggle fullscreen | F |
+| Toggle fullscreen | F, F11, Alt+Enter |
 | Cancel / close panel | Escape |
 | User guide | F1 |
 
 **Escape** does one thing a press: it leaves control bar editing, dismisses a message, closes the side panel, or leaves full screen, in that order.
 
-## Keys that cannot be changed
+F11 and Alt+Enter came after the others. If you had already given either of them to another action or to a plugin's command, it stays there, and fullscreen keeps F and the other.
+
+## Keys the menus use
 
 | Key | What it does |
 |---|---|
@@ -145,8 +148,9 @@ The wheel's zoom follows [Zoom with the wheel](settings.md#mouse-wheel): with Sh
 | F10 | Opens or closes the menu bar's first menu (while the menu bar is shown) |
 | Alt+F, Alt+P, Alt+V, Alt+A, Alt+S, Alt+W, Alt+T, Alt+H | Open the File, Playback, Video, Audio, Subtitles, View, Tools and Help menus (while the menu bar is shown) |
 | Arrows, Enter, Esc | Move through, choose from and close an open menu |
+| The keyboard's Play/Pause, Next, Previous and Stop keys | Play or pause, the next or previous file, and Stop; from any program while a file is loaded (see [Media keys and Windows' media controls](window.md#media-keys-and-windows-media-controls)) |
 
-A shortcut you have bound yourself to Alt and a letter wins over the menu's letter.
+A shortcut you bind yourself to F10, Shift+F10 or Alt and a letter wins over what the menus do with that key: it runs your action while no menu is open. With a menu open, F10 still closes it and the letters still open menus. The Menu key cannot be bound.
 
 ## Mouse actions
 
@@ -175,8 +179,10 @@ The wheel and the side buttons are shortcuts like any other, and can be changed 
 
 - A new key replaces the action's keys and keeps what the mouse does for it. A new wheel or mouse button replaces all of its shortcuts.
 - If another action already had that shortcut, it is taken from that action, and that action's row says so.
+- A key that cannot be a shortcut is refused, and the action's own row says **That key can't be bound**.
 - **Clear** removes an action's shortcut.
-- **Restore default shortcuts**, at the bottom of the page, puts every shortcut back. **Reset page**, at the top, puts back the seek steps as well.
+- **Reset shortcuts**, at the bottom of the page, puts every shortcut back. It asks **Reset all shortcuts?** first; press it again within four seconds to confirm. **Reset page**, at the top, puts back the seek steps as well.
+- **Search settings** finds a shortcut by its action's name or its keys, and choosing the result goes straight to that action's **Rebind**.
 - Plugins' commands are listed under **Plugins** on the same page and can be given shortcuts the same way.
 
 The shortcuts you set are shown beside their commands in the menus.
