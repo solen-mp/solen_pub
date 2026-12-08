@@ -30,7 +30,7 @@ Dropping a folder on the window does the same.
 
 ## Playing a link or a file from the clipboard
 
-Copy a web address (or the path of a file), then press **Ctrl+V** or choose **Play Link or File from Clipboard** (on the empty screen and in the File menu). A link you paste yourself always plays, including one that points to a device on your own network.
+Copy a web address (or the path of a file), then press **Ctrl+V** or choose **Play Link or File from Clipboard** (on the empty screen and in the File menu). A link you paste yourself is always opened, including one that points to a device on your own network; under Strict [Media isolation](settings.md#security), though, such a link does not play (see [Playlists and streams](#playlists-and-streams)).
 
 ## Dragging and dropping
 
@@ -95,7 +95,8 @@ When the queue finishes and [Repeat](settings.md#playback) is off, [Auto-play ne
 Solen opens `.m3u` and `.m3u8` playlist files.
 
 - **Network streams in playlists.** By default a playlist may not point to internet radio or other streams, because a playlist you did not write can send the player to links you did not choose. Those entries are skipped and Solen says how many. Turn on [Allow network streams in playlists](settings.md#security) only for playlists you trust.
-- **Streams from your own network.** By default a playlist entry or a dropped link that points to this computer or your home network (such as `http://localhost/…`, `http://192.168.1.5/…` or `http://nas/…`) is not opened. Turn on [Allow streams from your own network](settings.md#security) if you stream from your own media server. A link you paste yourself, or open again from Recent, always plays.
+- **Streams from your own network.** By default a playlist entry or a dropped link that points to this computer or your home network (such as `http://localhost/…`, `http://192.168.1.5/…` or `http://nas/…`) is not opened. Turn on [Allow streams from your own network](settings.md#security) if you stream from your own media server. A link you paste yourself, or open again from Recent, is always opened.
+- **Your own network under Strict.** With [Media isolation](settings.md#security) on Strict (the default), web streams are played by a second player that may reach the internet only. Windows keeps it from this computer, and usually from the devices on your home network too, so a stream from your own server does not play there, whether it came from a playlist, a dropped link or a paste, and whatever Allow streams from your own network says. To play from your own server, choose Relaxed.
 
 ## Films split over several files
 
