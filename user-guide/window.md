@@ -30,8 +30,8 @@ Click the **pushpin** in the title bar, choose **View > Always on Top**, or turn
 
 ## Full screen
 
-- Press **F**, double-click the picture, choose **View > Fullscreen**, or use the Fullscreen control on the control bar.
-- Press **Esc** or **F** again, or choose **View > Exit Fullscreen**, to leave full screen.
+- Press **F**, **F11** or **Alt+Enter**, double-click the picture, choose **View > Fullscreen**, or use the Fullscreen control on the control bar.
+- Press **Esc** or one of those keys again, or choose **View > Exit Fullscreen**, to leave full screen.
 
 **Esc** does one thing a press: it first leaves control bar editing, then dismisses a message on screen, then closes the side panel, and then leaves full screen.
 
@@ -51,7 +51,7 @@ The side panel opens at the right of the window. Its tabs are **Chapters**, **Qu
 - Open a tab with its shortcut (**C** for Chapters, **Ctrl+L** for the Queue, **I** for Properties), from the View menu, or from its control on the control bar.
 - **Esc** closes the panel.
 - Drag the panel's left edge to make it wider or narrower. Double-click the edge to put the default width back. With the keyboard, Tab to the edge, then use Left and Right; Home puts the default width back.
-- **Pop out the panel** (the button at the top right of the panel) puts it in a window of its own. In that window, a pushpin keeps it on top, and **Dock to the player** puts it back.
+- **Pop out the panel** (the button at the top right of the panel) puts it in a window of its own. In that window, a pushpin keeps it on top, and **Dock to the player** puts it back. Closing that window while Properties is being edited asks about your changes, as closing the panel does.
 - With [Panels grow the window](settings.md#window) on, opening the panel widens the window instead of covering the picture, and a long list makes the window taller instead of scrolling. This does not apply when the window is maximized, in full screen or in the mini player.
 
 The tabs are described in [The queue](opening-files.md#the-queue), [Chapters](playback.md#chapters), [The Properties panel](tags-and-metadata.md#the-properties-panel), [Subtitles](playback.md#subtitles), [Picture adjustments](picture.md#picture-adjustments) and [Plugin panels](plugins.md#using-plugins).
@@ -68,19 +68,29 @@ The menu bar has the File, Playback, Video, Audio, Subtitles, View, Tools and He
 
 Over a playing video, the title bar, the menu bar and the control bar fade away when the pointer is still, and come back when it moves. The pointer hides with them. [Auto-hide delay](settings.md#controls) sets how long they wait (1.5 seconds by default, or Never). Keyboard shortcuts do not bring them back.
 
-With [Title, menu and control bars](settings.md#controls) set to **Outside the video**, the bars sit on strips of their own that never fade, and the window grows by the strips so the picture keeps its size. That applies only with the control bar along the bottom, and not in a small window, full screen or the mini player.
+With [Title, menu and control bars](settings.md#controls) set to **Outside the video**, the bars sit on strips of their own that never fade, and the window grows by the strips so the picture keeps its size. That applies only with the control bar along the bottom, and not in a small window, full screen or the mini player. On the control bar's strip, where there is no control, dragging moves the window as dragging the picture does, and the mouse wheel does what it does over the picture.
 
 ## The taskbar and Alt+Tab
 
-- Pointing at Solen's taskbar button shows a preview with **Previous**, **Play/Pause** and **Next** buttons under it.
+- Pointing at Solen's taskbar button shows a preview with **Previous**, **Play/Pause** and **Next** buttons under it. They are dimmed while nothing is loaded.
 - The taskbar button fills with the playing file's progress.
 - The taskbar preview and the Alt+Tab view show the video that is playing.
+
+## Media keys and Windows' media controls
+
+While a file is loaded, Solen takes part in Windows' media controls:
+
+- The keyboard's **Play/Pause**, **Next**, **Previous** and **Stop** keys work even when another program is in front. Windows sends them to the program that is playing, so they do not take the keys away from another player you are using.
+- Windows' media flyout (it opens beside the volume when you press a media key or a volume key) shows Solen, the title and whether it is playing, with Previous, Play or Pause, and Next buttons.
+- The title is the media's own title, or the file's name when it has none; never its folder. For a web stream with no title it is the last part of the address.
+
+With nothing loaded, Solen leaves the media controls; the media keys then work only while Solen's window is in front. What Windows shows, including on the lock screen, is described under [What Windows shows](privacy.md#what-windows-shows).
 
 ## The system tray
 
 Solen puts an icon in the notification area of the taskbar.
 
-- **Left-click** it to show or hide Solen.
+- **Left-click** it to show or hide Solen. A double-click counts as one click.
 - **Right-click** it for the tray menu: Play or Pause, Previous, Next, Stop, Mute or Unmute, Repeat, Open File…, Show Solen and Exit. Play and Stop are dimmed when nothing is loaded.
 
 [Tray menu style](settings.md#window) chooses between this text menu and a compact bar of icons.
