@@ -148,7 +148,7 @@ F11 and Alt+Enter came after the others. If you had already given either of them
 | F10 | Opens or closes the menu bar's first menu (while the menu bar is shown) |
 | Alt+F, Alt+P, Alt+V, Alt+A, Alt+S, Alt+W, Alt+T, Alt+H | Open the File, Playback, Video, Audio, Subtitles, View, Tools and Help menus (while the menu bar is shown) |
 | Arrows, Enter, Esc | Move through, choose from and close an open menu |
-| The keyboard's Play/Pause, Next, Previous and Stop keys | Play or pause, the next or previous file, and Stop; from any program while a file is loaded (see [Media keys and Windows' media controls](window.md#media-keys-and-windows-media-controls)) |
+| The keyboard's Play/Pause, Next, Previous and Stop keys | Play or pause, the next or previous file, and Stop, while Solen is in front; from any program while a file is loaded with [Media keys from any program](settings.md#playback) on (see [Media keys and Windows' media controls](window.md#media-keys-and-windows-media-controls)) |
 
 A shortcut you bind yourself to F10, Shift+F10 or Alt and a letter wins over what the menus do with that key: it runs your action while no menu is open. With a menu open, F10 still closes it and the letters still open menus. The Menu key cannot be bound.
 
