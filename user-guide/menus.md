@@ -1,6 +1,6 @@
 # Menus
 
-Every menu in Solen and what is in it. Commands that act on the playing file are dimmed when nothing is playing. Each command shows its shortcut beside it, when it has one.
+Every menu in Solen and what is in it. Commands that act on the playing file are dimmed when nothing is playing. Each command shows its shortcut beside it, when it has one. In the longer menus a line separates groups of commands; the arrow keys step over it.
 
 [Back to the table of contents](README.md)
 
@@ -57,6 +57,7 @@ The menu bar runs along the top of the window. Show or hide it with **Ctrl+M** (
 |---|---|
 | Volume Up, Volume Down | Change the volume |
 | Mute / Unmute | Turn the sound off or on |
+| Audio Track | The file's audio tracks, in a submenu, with a tick beside the one playing; choose one to play it. Dimmed when there are none |
 | Next Audio Track | Step to the next audio track |
 | Audio Earlier, Audio Later | Move the sound against the picture by 0.1 second |
 | Reset Audio Offset | Put the audio offset back; shows the current offset while there is one |
@@ -66,6 +67,8 @@ The menu bar runs along the top of the window. Show or hide it with **Ctrl+M** (
 | Command | What it does |
 |---|---|
 | Turn Subtitles On / Off | Show or hide subtitles |
+| Subtitle Track | **None** and the file's subtitle tracks, in a submenu, with a tick beside the one showing; choose one to show it, or **None** to turn subtitles off. Dimmed when there are none. A subtitle a plugin offers appears here once it has started; before that it is in the subtitle picker on the control bar |
+| Next Subtitle Track | Step to the next subtitle track; after the last one subtitles turn off, and the next step turns the first one on |
 | Subtitle Earlier, Subtitle Later | Move the subtitles by 0.1 second |
 | Reset Subtitle Offset | Put the subtitle offset back; shows the current offset while there is one |
 | Load Subtitle File… | Add a subtitle file to the playing video |
@@ -119,7 +122,7 @@ Right-click the picture or the empty screen (or press **Shift+F10** or the Menu 
 
 ## The tray menu
 
-Right-click Solen's icon in the notification area: Play or Pause, Previous, Next, Stop, Mute or Unmute, Repeat, Open File…, Show Solen and Exit. See [The system tray](window.md#the-system-tray).
+Right-click Solen's icon in the notification area: Play or Pause, Previous, Next, Stop, Mute or Unmute, Repeat, Open File…, Show Solen and Exit, with the shortcut beside each one that has one. See [The system tray](window.md#the-system-tray).
 
 ## Deleting the playing file
 
