@@ -17,6 +17,14 @@ Solen connects to the internet only for these:
 
 **Help > User Guide** (or **F1**) hands one fixed address to your web browser, which then does the connecting; Solen sends nothing with it.
 
+## What Windows shows
+
+While a file is loaded, Solen tells Windows' media controls the title and whether it is playing, so the media keys work from any program (see [Media keys and Windows' media controls](window.md#media-keys-and-windows-media-controls)). Windows shows that title in its media flyout, and on the lock screen if the computer is locked while the file is loaded, where anyone at the computer can see it and use Play, Pause, Previous and Next.
+
+- The title is the media's own title or the file's name, never its folder or full path, and no picture is sent.
+- Nothing goes over the network for it, and Solen keeps nothing of it. When the file is closed or Solen exits, Windows stops showing it.
+- [Keep a list of recent files](settings.md#resume) does not change this: the title is shown while the file is loaded, whether or not the list is kept.
+
 ## What Solen keeps on your computer
 
 Solen keeps its data in its own folder, `%APPDATA%\Solen` (paste that into File Explorer's address bar to open it). The bottom of the Settings window shows the settings file's path, with **Reveal**.
