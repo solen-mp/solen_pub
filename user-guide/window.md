@@ -15,7 +15,7 @@ The Settings button is always there on the empty screen. While a video plays, it
 - **Move the window** by dragging its title bar, or by dragging anywhere on the picture (except in full screen).
 - **Resize** by dragging an edge or a corner. With [Lock aspect while resizing](settings.md#window) on (the default), the window keeps the picture's shape as you drag.
 - **Grow or shrink the window** from its center with **Ctrl** and the mouse wheel.
-- **The size a video opens at** is set by [Size on open](settings.md#window): the same window area for every video (Default), the largest that fits the screen, or the video's actual size.
+- **The size a video opens at** is set by [Size on open](settings.md#window): the same window area for every video (Same area, the default), the largest that fits the screen, or the video's actual size.
 - **Where the window opens.** With [Remember where the window was](settings.md#window) on (the default), Solen reopens where it was closed, on the same screen, maximized if it was.
 
 The smallest the window can be is 480 by 270 pixels.
@@ -78,13 +78,15 @@ With [Title, menu and control bars](settings.md#controls) set to **Outside the v
 
 ## Media keys and Windows' media controls
 
-While a file is loaded, Solen takes part in Windows' media controls:
+The keyboard's **Play/Pause**, **Next**, **Previous** and **Stop** keys work while Solen's window is in front.
 
-- The keyboard's **Play/Pause**, **Next**, **Previous** and **Stop** keys work even when another program is in front. Windows sends them to the program that is playing, so they do not take the keys away from another player you are using.
-- Windows' media flyout (it opens beside the volume when you press a media key or a volume key) shows Solen, the title and whether it is playing, with Previous, Play or Pause, and Next buttons.
+To have them work from any program, turn on [Media keys from any program](settings.md#playback) (off by default). Windows then shows the file's name in its media pop-up and on the lock screen, which is why it is off until you choose it. With it on, while a file is loaded, Solen takes part in Windows' media controls:
+
+- The media keys work even when another program is in front. Windows sends them to the program that is playing, so they do not take the keys away from another player you are using.
+- Windows' media pop-up (its media flyout, which opens beside the volume when you press a media key or a volume key) shows Solen, the title and whether it is playing, with Previous, Play or Pause, and Next buttons.
 - The title is the media's own title, or the file's name when it has none; never its folder. For a web stream with no title it is the last part of the address.
 
-With nothing loaded, Solen leaves the media controls; the media keys then work only while Solen's window is in front. What Windows shows, including on the lock screen, is described under [What Windows shows](privacy.md#what-windows-shows).
+Turning the setting off takes effect at once: Windows stops showing Solen, and the media keys again work only while Solen is in front. With nothing loaded, Solen leaves the media controls either way. What Windows shows, including on the lock screen, is described under [What Windows shows](privacy.md#what-windows-shows).
 
 ## The system tray
 
