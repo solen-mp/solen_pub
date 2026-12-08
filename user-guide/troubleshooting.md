@@ -68,12 +68,12 @@ Your changes are kept. Try the write again from Properties, or discard them ther
 
 - On **Settings > Keyboard & mouse**, check what the action is bound to. Binding a key to one action takes it from any other, and that row says so.
 - While the menu bar is shown, **Alt** with a menu's letter opens that menu, unless you bound that combination to something yourself.
-- **Restore default shortcuts** puts every shortcut back.
+- **Reset shortcuts** puts every shortcut back.
 
 ## Putting settings back
 
 - The revert button beside a changed setting puts that one back.
-- **Reset page** puts back one page; **Restore defaults** puts back everything (see [The settings window](settings.md#the-settings-window)).
+- **Reset page** puts back one page; **Reset everything** puts back everything, plugins' switches and permissions included (see [The settings window](settings.md#the-settings-window)).
 - After an update, Solen converts settings an older version wrote the first time it starts, and says so once in a short message. Your old settings are kept beside them as `solen.toml.before-update`.
 - An update applies an answer from Setup's pages only when you changed it there, so a setting you changed in Solen stays as you set it.
 
