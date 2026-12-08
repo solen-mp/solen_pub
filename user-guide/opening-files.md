@@ -61,6 +61,8 @@ The queue is the list of files to play. Open it with **Ctrl+L**, **View > Queue*
 - Click the **×** on a row to remove it.
 - With the keyboard: Tab into the list, then use the Up and Down arrows to move, Page Up, Page Down, Home and End to jump, **Enter** to play, **Delete** to remove, and **Alt+Up** or **Alt+Down** to move a row.
 
+The row the keyboard is on stays on the same file when you use the mouse: a row you drag becomes the marked one, and removing another row with its **×** leaves the mark where it was.
+
 When the pointer is over a row, the full path of that file is shown at the bottom of the panel.
 
 ### Shuffle and repeat
