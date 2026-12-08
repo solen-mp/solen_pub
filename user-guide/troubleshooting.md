@@ -32,6 +32,7 @@ If the empty screen says **Playback is unavailable**, the part of Solen that pla
 The reason stays on the empty screen until something plays, with **Try again**. When a file in the queue will not play, Solen names it and goes on to the next one.
 
 - With [Media isolation](settings.md#security) set to Strict, the player can read only the file it is given.
+- A stream from this computer or a server on your home network does not play under Strict, even with [Allow streams from your own network](settings.md#security) on: Windows keeps the stream player from those addresses. Choose Relaxed to play it. See [Playlists and streams](opening-files.md#playlists-and-streams).
 - If the file still will not play, [report it](#reporting-a-problem), with the reason Solen gave.
 
 ## Some playlist entries were skipped
