@@ -217,6 +217,8 @@ Terms, features, settings and shortcuts, in alphabetical order. Settings are wri
 - **Media flyout**: [Media keys and Windows' media controls](window.md#media-keys-and-windows-media-controls)
 - **Media isolation** (setting): [Security](settings.md#security); [Playback is unavailable](troubleshooting.md#playback-is-unavailable)
 - **Media keys** (Play/Pause, Next, Previous, Stop): [Media keys and Windows' media controls](window.md#media-keys-and-windows-media-controls)
+- **Media keys from any program** (setting): [Playback settings](settings.md#playback); [Media keys and Windows' media controls](window.md#media-keys-and-windows-media-controls); [What Windows shows](privacy.md#what-windows-shows)
+- **Media pop-up** (Windows): [Media keys and Windows' media controls](window.md#media-keys-and-windows-media-controls)
 - **Menu bar**: [The menu bar](window.md#the-menu-bar); its menus: [Menus](menus.md#the-menu-bar)
 - **Menu key**: [Keys the menus use](shortcuts.md#keys-the-menus-use)
 - **Mini player**: [The mini player](window.md#the-mini-player)
@@ -310,6 +312,7 @@ Terms, features, settings and shortcuts, in alphabetical order. Settings are wri
 ## S
 
 - **S**, screenshot: [Frames](shortcuts.md#frames)
+- **Same area** (window size): [Window settings](settings.md#window); [Moving and resizing](window.md#moving-and-resizing)
 - **Saturation**: [Picture adjustments](picture.md#picture-adjustments)
 - **Save queue…**: [Saving and clearing the queue](opening-files.md#saving-and-clearing-the-queue)
 - **Save Settings to MKV…**: [Saving your settings into the video file](tags-and-metadata.md#saving-your-settings-into-the-video-file)
