@@ -67,7 +67,7 @@ Opening another file clears the loop. With [Remember how I left each video](sett
 
 ## Audio tracks
 
-- Click the **Audio track** control on the control bar to choose a track. Your [preferred languages](settings.md#languages) are listed first.
+- Click the **Audio track** control on the control bar to choose a track; choosing one closes the list. Your [preferred languages](settings.md#languages) are listed first. **Shift+click** (or **Shift+Enter**) adds a track to the ones playing, or takes it out, and leaves the list open for the next.
 - **Audio > Next Audio Track** steps to the next track. It has no shortcut until you give it one.
 
 ### Audio offset
@@ -77,7 +77,7 @@ If the sound is out of step with the picture, use **Audio > Audio Earlier** and 
 ## Subtitles
 
 - **Show or hide subtitles:** **V**, or **Subtitles > Turn Subtitles On** or **Off**.
-- **Choose a track:** click the **Subtitles** control on the control bar, or open the **Subtitles** panel (under **More** in the [side panel](window.md#the-side-panel)). The panel lists each track with labels such as Default, Forced, SDH, Commentary, Text description, Picture, External and From a plugin, and a **Subtitles off** row. With the keyboard, Tab to a track and press **Enter** to choose it.
+- **Choose a track:** click the **Subtitles** control on the control bar (choosing a track there closes the list, as the audio list does), or open the **Subtitles** panel (under **More** in the [side panel](window.md#the-side-panel)). The panel lists each track with labels such as Default, Forced, SDH, Commentary, Text description, Picture, External and From a plugin, and a **Subtitles off** row. With the keyboard, Tab to a track and press **Enter** to choose it.
 - **Subtitle timing:** **Subtitles > Subtitle Earlier** and **Subtitle Later** move the subtitles by 0.1 second. The Subtitles panel has the same **−0.1s**, **+0.1s** and **Reset** buttons and shows the current offset.
 - **Load a subtitle file:** **Subtitles > Load Subtitle File…**, the button at the top of the Subtitles panel, or drop the file on the playing video.
 - **How subtitles look:** see the [Subtitles settings](settings.md#subtitles). Font, color and bold do not apply to picture-based subtitles.
