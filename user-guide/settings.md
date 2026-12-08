@@ -51,6 +51,7 @@ What plays next, languages, where a video resumes, and which files go with it.
 | Offer to restore the queue | On, Off | On | When Solen starts, offers to bring back the queue you had when you closed it (two or more files). |
 | MKV segments | Off, Autoplay, Combine | Combine | For a film split over several MKV files: Combine joins them on one seek bar, Autoplay starts the next part, Off plays each alone. Takes effect with the next file you open. |
 | Repeat | Off, All, One | Off | What happens when the queue or the file ends: All plays the queue again, One plays this file again. The Repeat button and the Playback menu change it too. |
+| Media keys from any program | On, Off | Off | Windows shows the file's name in its media pop-up and on the lock screen, and the keyboard's Play/Pause, Next, Previous and Stop keys work with another program in front. Off, Windows shows nothing of Solen and the media keys work only while Solen is in front. Takes effect at once. See [Media keys and Windows' media controls](window.md#media-keys-and-windows-media-controls). |
 
 ### Languages
 
@@ -73,7 +74,7 @@ What plays next, languages, where a video resumes, and which files go with it.
 |---|---|---|---|
 | Media isolation | Relaxed, Strict | Strict | How much the part of Solen that plays your videos can reach on this computer. **Strict:** the player can read only the file it is given, and a file on this computer has no network at all; a web stream is played by a second player that has the network and nothing else. **Relaxed:** it can read anything you can, but cannot change your files or start programs. If Strict cannot start, Solen says so and plays nothing until you choose Relaxed. Takes effect for the player with the next file, and for seek previews and plugins when Solen next starts. |
 | Allow network streams in playlists | On, Off | Off | Lets a playlist file (.m3u) point to internet radio and other streams. Off, those entries are skipped and Solen says how many. Turn it on only for playlists you trust. |
-| Allow streams from your own network | On, Off | Off | Lets a playlist or a dropped link point to this computer or a device on your home network, such as a media server. A link you paste yourself, or open again from Recent, always plays. |
+| Allow streams from your own network | On, Off | Off | Lets a playlist or a dropped link point to this computer or a device on your home network, such as a media server. A link you paste yourself, or open again from Recent, is always opened. Under Strict media isolation the player of web streams may reach the internet only, and Windows keeps it from this computer and usually from your home network, so such a link does not play there even with this on, or pasted: choose Relaxed to play from your own server. |
 
 ### Resume
 
@@ -237,8 +238,8 @@ Sizing, resize behavior and multiple windows.
 
 | Setting | Choices | Default | What it does |
 |---|---|---|---|
-| Size on open | Default, Fit to screen, Actual size | Default | Default: the same window area for every video, in its own shape. Fit to screen fills the monitor; Actual size is the video's own size. |
-| Portrait videos | Same size as a wide video, Fit inside the same box | Same size as a wide video | How tall or square videos open with Size on open set to Default: as big as a wide one, or fitted inside the empty window's box. Dimmed while Size on open is not Default. |
+| Size on open | Same area, Fit to screen, Actual size | Same area | Same area: one window area for every video, in its own shape, so a wide film and a narrow one open about as big. Fit to screen fills the monitor; Actual size is the video's own size. |
+| Portrait videos | Same size as a wide video, Fit inside the same box | Same size as a wide video | How tall or square videos open with Size on open set to Same area: as big as a wide one, or fitted inside the empty window's box. Dimmed while Size on open is not Same area. |
 | Lock aspect while resizing | On, Off | On | The window keeps the picture's shape while you drag an edge. A window snapped to a side or corner is left alone. |
 | Remember where the window was | On, Off | On | Reopens where it was closed (same spot, same screen), maximized if it was. Off: centered on the main screen. |
 | Always on top | On, Off | Off | Keeps Solen above other windows, as the pushpin in the title bar does. |
