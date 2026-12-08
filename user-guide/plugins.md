@@ -54,7 +54,7 @@ A plugin asks for permissions when it is installed. The Plugin setup window list
 
 Switching a plugin on gives it its standard permissions. Each sensitive permission is asked for separately: on the plugin's card, choose **Allow…**, and Solen asks **Grant a sensitive permission?**, with **Not now** and **Grant**. Grant it only to a plugin you trust.
 
-On a plugin's card you can **Revoke** a permission, or allow it again. If a plugin is updated and asks for something new, its card says so and asks again.
+On a plugin's card, point at a standard permission, or reach it with Tab, to see what it allows. You can **Revoke** a permission, or allow it again. If a plugin is updated and asks for something new, its card says so and asks again.
 
 A plugin that needs a site on the internet has a permission for each site, shown on its card, and needs [Allow plugins to use the network](settings.md#plugins) on as well.
 
