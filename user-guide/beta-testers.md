@@ -21,7 +21,7 @@ Run `Solen-Setup`. Its first page asks **Who is Solen for?**:
 - **For everyone on this PC** (already chosen) needs administrator approval, which Windows asks for when you choose **Next**.
 - **Just for me** needs none.
 
-Then Setup shows the license, asks a few questions about how you want Solen to look and behave (all of them can be changed later in [Settings](settings.md)), and installs. The steps are in [Installing Solen](getting-started.md#installing-solen). To install a newer beta over an older one, see [Updating Solen](getting-started.md#updating-solen).
+Then Setup shows the license, asks which files to open with Solen, and installs. The first time Solen starts, it asks a few questions about how you want it to look and behave, in a window over the player (all of them can be changed later in [Settings](settings.md), and **Skip** changes nothing). The steps are in [Installing Solen](getting-started.md#installing-solen) and [The first time Solen starts](getting-started.md#the-first-time-solen-starts). To install a newer beta over an older one, see [Updating Solen](getting-started.md#updating-solen): the first start after it shows what is new.
 
 ## First things to try
 
