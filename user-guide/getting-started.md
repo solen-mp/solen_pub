@@ -29,16 +29,25 @@ Use the arrow keys or click to choose, then **Next**. If Windows does not get ad
 
 After that, the first page shows the license agreement. Choose **I accept** to go on, or **I don't accept** to leave Setup without changing anything. **Third-party notices** opens the notices for the parts Solen is built from in Notepad.
 
-### First-install questions
+### Files
 
-A first install asks four pages of questions. You can change every answer later in [Settings](settings.md).
+Setup asks which kinds of files to open with Solen: Video files, Audio files, Playlists, and More formats (less common types such as .ts and .wmv). Solen is added to the **Open with** list for each kind you tick. It never makes itself your default player; you choose that in Windows.
 
-1. **Make Solen yours.** Theme (Windows, Light or Dark), accent color (Blue, Violet, Green, Orange or Windows), and the language Solen plays audio and subtitles in when a file has it. More languages can be added later in [Preferred languages](settings.md#languages).
-2. **Open these files with Solen.** Boxes for Video files, Audio files, Playlists, and More formats (less common types such as .ts and .wmv). Solen is added to the **Open with** list for each type you tick. It never makes itself your default player; you choose that in Windows.
-3. **The player window.** Whether the controls sit over the picture or in a strip below it, a big or slim control bar, whether the menu bar is shown, what happens when you open a half-watched video again (Ask me, or Go on at once), and whether a thin position bar appears for a moment after you skip while the controls are hidden.
-4. **Playing safely.** [Media isolation](settings.md#security) (Strict, recommended, or Relaxed) and whether plugins are allowed.
+Then choose **Install**. When it finishes, Setup can start Solen for you. Solen is also in the Start menu. Setup asks nothing else and changes none of your settings: Solen asks the rest itself, the first time it starts.
 
-Then choose **Install**. When it finishes, **Open Solen** starts the player. Solen is also in the Start menu.
+### The first time Solen starts
+
+The first time Solen starts on this PC with your Windows account, a **Welcome to Solen** window opens over the player with three pages of questions. You can change every answer later in [Settings](settings.md).
+
+1. **Make Solen yours.** Theme (Windows, Light or Dark), accent color (Blue, Violet, Green, Orange or Windows), and the language Solen plays audio and subtitles in when a file has it. More languages can be added later in [Preferred languages](settings.md#languages). The pages start on Windows' theme, Windows' accent color and the language Windows is set to.
+2. **The player window.** Whether the controls sit over the picture or in a strip below it, a big or slim control bar, whether the menu bar is shown, what happens when you open a half-watched video again (Ask me, or Go on at once), and whether a thin position bar appears for a moment after you skip while the controls are hidden.
+3. **Playing safely.** [Media isolation](settings.md#security) (Strict, recommended, or Relaxed) and whether plugins are allowed.
+
+**Next** and **Back** move between the pages, and **Done** on the last one keeps your answers. **Skip** (or Escape, or closing the window) changes nothing: Solen keeps its own defaults. Use Tab to move between the questions and the arrow keys to change an answer; each question is read out by a screen reader. If Solen is closed before you answer, it asks again the next time it starts.
+
+If you started Solen by opening a video, the questions come first, and the video plays when you choose **Done** or **Skip**.
+
+The questions are asked once for each Windows account, so another person who signs in to this PC is asked too. If your settings were already there from an earlier version of Solen, you are not asked.
 
 ### Just for you, or for everyone
 
@@ -49,11 +58,14 @@ A first install asks which you want (see [Who Solen is for](#who-solen-is-for)).
 
 ## Updating Solen
 
-Run the Setup of a newer version. An update shows:
+Run the Setup of a newer version. Your settings and plugins are kept.
 
-- **Update Solen**, saying which version is installed and which it updates to. Your settings and plugins are kept.
-- **New in Solen** *version*, the release notes, when there are any, with **See all changes**.
-- **Changes to how Solen works**, only when a default changed or an older setting is converted. Each changed default has a box, and nothing changes for you unless you tick it. Converted settings are listed under **Also updated for you**, and a copy of your old settings is kept beside them as `solen.toml.before-update`. If you change your mind later, use **Use the new defaults** in [Settings](settings.md#the-settings-window).
+The first time the new version starts, Solen shows **What's new in Solen**, once:
+
+- **What's new in this version**, the release notes, grouped as New, Better and Fixed.
+- **Changes to how Solen works**, only when a default changed. Each changed default has a box, and nothing changes for you unless you tick it: **Keep my settings** keeps everything as it is, and **Use 1 new default** (or more) takes the ones you ticked. Closing the window keeps everything as it is too. If you change your mind later, use **Use the new defaults** in [Settings](settings.md#use-the-new-defaults).
+
+When there is nothing new to tell you, nothing is shown. If Solen converted your settings from an older version, it says so once, in a short message, and keeps a copy of your old settings beside them as `solen.toml.before-update`.
 
 If Solen is open, Setup asks it to close first.
 
