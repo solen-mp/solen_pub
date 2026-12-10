@@ -38,6 +38,7 @@ Solen keeps its data in its own folder, `%APPDATA%\Solen` (paste that into File 
 | Picture adjustments | `picture.toml` | The adjustments set on each video, to offer them again |
 | Recent files | `recent.toml` | The last files you played, **with their names and locations** |
 | The last queue | `queue.toml` | The queue Solen ended with, to offer it back |
+| What Solen has shown | `welcome.toml` | Whether the first-run questions are still to be asked, which release's What's new you have seen, and the changed defaults still to offer; no setting |
 | Logs | `solen.log` and the `logs` folder | See [Logs](#logs) |
 | Plugins | `plugins`, `plugin-data`, `plugin-cache` | Installed plugins, their settings and saved data, and their caches |
 | Downloaded components | `components` | Files plugins downloaded |
