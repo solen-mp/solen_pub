@@ -139,8 +139,10 @@ Terms, features, settings and shortcuts, in alphabetical order. Settings are wri
 - **F11**, toggle fullscreen: [Window](shortcuts.md#window)
 - **Feedback**: [Reporting a problem](troubleshooting.md#reporting-a-problem)
 - **File menu**: [File](menus.md#file)
-- **File types**: [File types](opening-files.md#file-types); choosing them in Setup: [First-install questions](getting-started.md#first-install-questions)
+- **File types**: [File types](opening-files.md#file-types); choosing them in Setup: [Files](getting-started.md#files)
 - **Films split over several files**: [Films split over several files](opening-files.md#films-split-over-several-files)
+- **First start**: [The first time Solen starts](getting-started.md#the-first-time-solen-starts)
+- **First-run questions**: [The first time Solen starts](getting-started.md#the-first-time-solen-starts)
 - **Fit to screen** (window): [Window settings](settings.md#window)
 - **For beta testers**: [For beta testers](beta-testers.md)
 - **Folder** (screenshots setting): [Screenshots](settings.md#screenshots)
@@ -405,6 +407,8 @@ Terms, features, settings and shortcuts, in alphabetical order. Settings are wri
 ## W
 
 - **Wheel**: [Mouse actions](shortcuts.md#mouse-actions); [Mouse wheel](settings.md#mouse-wheel)
+- **Welcome window**: [The first time Solen starts](getting-started.md#the-first-time-solen-starts)
+- **What's new**: [Updating Solen](getting-started.md#updating-solen)
 - **Window settings**: [Window](settings.md#window)
 - **Write changes** (to a video file): [Writing changes to the file](tags-and-metadata.md#writing-changes-to-the-file)
 - **Write views to the video file**: [Named views in the file](tags-and-metadata.md#named-views-in-the-file)
