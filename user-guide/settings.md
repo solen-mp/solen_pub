@@ -33,7 +33,7 @@ Open Settings in any of these ways:
 
 ### Use the new defaults
 
-If an update changed a default and you kept your earlier setting, a notice at the top of the Settings window says so, with **Use the new defaults** to change your mind (see [Updating Solen](getting-started.md#updating-solen)). **Not now** puts the notice away until you next start Solen; nothing is changed.
+If an update changed a default and you kept your earlier setting (by leaving its box unticked in **What's new**, the first time the new version started), a notice at the top of the Settings window says so, with **Use the new defaults** to change your mind (see [Updating Solen](getting-started.md#updating-solen)). **Not now** puts the notice away until you next start Solen; nothing is changed.
 
 ### Settings a plugin can replace
 
